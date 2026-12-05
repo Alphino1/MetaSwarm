@@ -20,9 +20,9 @@ This repository follows the **updated author version**, which is not separately 
 
 ## Links
 
-📄 &nbsp;[Published version (ACL Anthology)](https://aclanthology.org/2026.abjadnlp-1.21/) &nbsp;|&nbsp; 🤗 &nbsp;[Artifact page on Hugging Face](https://huggingface.co/spaces/Alphatin/MetaSwarm) &nbsp;|&nbsp; 🌐 &nbsp;[Project page](https://metaswarm-eacl-project.pages.dev) &nbsp;|&nbsp; 📄 &nbsp;[Paper, updated author version (PDF)](https://metaswarm-eacl-project.pages.dev/papers/metaswarm-author-version.pdf) &nbsp;|&nbsp; 🎞️ &nbsp;[Poster (PDF)](https://metaswarm-eacl-project.pages.dev/papers/metaswarm-eacl-poster.pdf) &nbsp;|&nbsp; 📊 &nbsp;[Slides (PPTX)](https://metaswarm-eacl-project.pages.dev/papers/metaswarm-slides.pptx)
+📄 &nbsp;[Published version (ACL Anthology)](https://aclanthology.org/2026.abjadnlp-1.21/) &nbsp;|&nbsp; 🤗 &nbsp;[Artifact page on Hugging Face](https://huggingface.co/spaces/Alphatin/MetaSwarm) &nbsp;|&nbsp; 🌐 &nbsp;[Project page](https://metaswarm-eacl-project.pages.dev) &nbsp;|&nbsp; 📄 &nbsp;[Paper, updated author version (PDF)](https://metaswarm-eacl-project.pages.dev/papers/metaswarm-author-version.pdf) &nbsp;|&nbsp; 🎞️ &nbsp;[Poster (PDF)](https://metaswarm-eacl-project.pages.dev/papers/metaswarm-eacl-poster.pdf)
 
-The Hugging Face [Space](https://huggingface.co/spaces/Alphatin/MetaSwarm) mirrors the paper, poster, slides, `CITATION.cff` and this code tree, so the artifacts stay reachable even if this repository moves. Browse the [files](https://huggingface.co/spaces/Alphatin/MetaSwarm/tree/main) directly.
+The Hugging Face [Space](https://huggingface.co/spaces/Alphatin/MetaSwarm) mirrors the paper, poster, `CITATION.cff` and this code tree, so the artifacts stay reachable even if this repository moves. Browse the [files](https://huggingface.co/spaces/Alphatin/MetaSwarm/tree/main) directly.
 
 ## Contents
 
